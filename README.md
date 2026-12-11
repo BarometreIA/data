@@ -5,6 +5,9 @@ sur la présidentielle française de 2027 : visibilité des personnalités polit
 appréciations et sources citées. Retrouvez les résultats et la méthode sur
 [barometre.ai](https://barometre.ai).
 
+Les données sont mises à disposition sous licence **CC BY-SA** (Creative Commons
+Attribution – Partage dans les mêmes conditions).
+
 Chaque release contient un instantané complet des données disponibles pour la
 campagne et la version indiquées dans son manifeste, depuis leur début :
 
