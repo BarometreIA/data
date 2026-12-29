@@ -16,7 +16,7 @@ campagne et la version indiquées dans son manifeste, depuis leur début :
 - `data.zip.sha256` : empreinte de contrôle de l’archive ;
 - `manifest.json` : inventaire des fichiers, empreintes et contexte de traitement.
 
-[Télécharger la dernière release](https://github.com/BarometreIA/data/releases/tag/snapshot-20261228T052106Z-7421313bbf0e).
+[Télécharger la dernière release](https://github.com/BarometreIA/data/releases/tag/snapshot-20261229T052212Z-2c57a32c5629).
 
 Les deux dernières releases publiées sont conservées. Chaque archive est complète
 et peut être utilisée sans télécharger les précédentes.
